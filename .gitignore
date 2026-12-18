@@ -1,0 +1,9 @@
+# Binaries
+*.exe
+*.test
+*.out
+ parkir
+main
+
+# Editor / OS
+.DS_Store
