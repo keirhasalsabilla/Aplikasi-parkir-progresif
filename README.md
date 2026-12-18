@@ -15,4 +15,4 @@ Proyek mata kuliah pemrograman berbasis **Go** untuk menghitung biaya parkir pro
 
 ## Dokumentasi
 - Pseudocode: `docs/pseudocode.md`
-- Flowchart: `docs/flowchart_parkir`
+- Flowchart: `docs/flowchart_parkir.svg`
