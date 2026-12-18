@@ -13,9 +13,6 @@ Proyek mata kuliah pemrograman berbasis **Go** untuk menghitung biaya parkir pro
 - **Besar:** Weekday 5.000 / 2.000, Weekend 6.000 / 2.000, Denda karcis 7.000
 - **Denda menginap:** 10.000 (jika beda hari atau durasi > 12 jam)
 
-## Keterbatasan Sistem
-- Belum mendeteksi parkir lintas minggu karena hanya menerima nama hari dan jam `0–23` tanpa tanggal/timestamp.
-
 ## Dokumentasi
 - Pseudocode: `docs/pseudocode.md`
-- Flowchart: 
+- Flowchart: `docs/flowchart_parkir`
