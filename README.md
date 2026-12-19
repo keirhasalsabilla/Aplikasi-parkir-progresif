@@ -14,5 +14,5 @@ Proyek mata kuliah pemrograman berbasis **Go** untuk menghitung biaya parkir pro
 - **Denda menginap:** 10.000 (jika beda hari atau durasi > 12 jam)
 
 ## Dokumentasi
-- Pseudocode: `docs/pseudocode.md`
-- Flowchart: `docs/flowchart_parkir.svg`
+- Pseudocode: `docs/`
+- Flowchart: `docs/`
