@@ -83,21 +83,12 @@ func main() {
 			fmt.Println("Error: masukkan iya atau tidak (huruf kecil).")
 		}
 
-		durasi_jam := 0
-		if hari_menginap > 0 {
-			durasi_jam = hari_menginap*24 + (jam_keluar - jam_masuk)
-			if durasi_jam <= 0 {
-				durasi_jam = hari_menginap * 24
-			}
-		} else {
-			if hari_masuk == hari_keluar && jam_keluar >= jam_masuk {
-				durasi_jam = jam_keluar - jam_masuk
-			} else {
-				durasi_jam = (24 - jam_masuk) + jam_keluar
-			}
-			if durasi_jam <= 0 {
-				durasi_jam = 1
-			}
+		durasi_jam := hari_menginap*24 + (jam_keluar - jam_masuk)
+		if hari_menginap == 0 && (hari_masuk != hari_keluar || jam_keluar < jam_masuk) {
+			durasi_jam += 24
+		}
+		if durasi_jam <= 0 {
+			durasi_jam = 1
 		}
 
 		kategori_hari := "weekday"
