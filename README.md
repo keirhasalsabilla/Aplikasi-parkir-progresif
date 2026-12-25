@@ -27,7 +27,8 @@ go run main.go
 
 ## Dokumentasi & Struktur
 - Kode utama: `main.go`
-- Pseudocode & Flowchart: `docs/`
+- Pseudocode: `docs/pseudocode.md`
+- Flowchart: `docs/Flowchart_Parkir_Progresif_Final.svg`
 
 ## Informasi Akademik
 - Mata Kuliah: Berpikir Komputasional dan Pengenalan Pemrograman
